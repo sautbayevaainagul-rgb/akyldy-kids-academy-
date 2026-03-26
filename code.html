@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Akyldy Kids - Развивающий центр</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#e6e8ea",
+              "on-primary-container": "#00224a",
+              "on-error": "#ffefee",
+              "surface-container-high": "#e0e3e4",
+              "error-container": "#fb5151",
+              "tertiary": "#006b1b",
+              "inverse-surface": "#0c0f10",
+              "inverse-primary": "#609efd",
+              "inverse-on-surface": "#9b9d9e",
+              "secondary-dim": "#5f4e00",
+              "secondary-fixed": "#fdd400",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed-variant": "#002b5b",
+              "on-primary-fixed": "#000000",
+              "error": "#b31b25",
+              "surface-dim": "#d1d5d7",
+              "secondary-fixed-dim": "#edc600",
+              "on-tertiary": "#d1ffc8",
+              "on-surface": "#2c2f30",
+              "tertiary-fixed-dim": "#8ded89",
+              "outline": "#757778",
+              "tertiary-container": "#9bfc96",
+              "on-error-container": "#570008",
+              "on-background": "#2c2f30",
+              "on-secondary": "#fff2ce",
+              "surface-tint": "#005ab2",
+              "outline-variant": "#abadae",
+              "surface": "#f5f6f7",
+              "on-surface-variant": "#595c5d",
+              "on-tertiary-fixed": "#004d11",
+              "secondary-container": "#fdd400",
+              "primary-fixed-dim": "#5493f1",
+              "on-tertiary-container": "#006218",
+              "primary-fixed": "#64a1ff",
+              "on-secondary-container": "#594a00",
+              "secondary": "#6d5a00",
+              "on-secondary-fixed": "#433700",
+              "on-secondary-fixed-variant": "#645300",
+              "on-tertiary-fixed-variant": "#006d1c",
+              "surface-variant": "#dadddf",
+              "background": "#f5f6f7",
+              "surface-container-low": "#eff1f2",
+              "tertiary-fixed": "#9bfc96",
+              "primary-container": "#64a1ff",
+              "surface-container-highest": "#dadddf",
+              "surface-bright": "#f5f6f7",
+              "tertiary-dim": "#005d16",
+              "primary": "#005ab2",
+              "on-primary": "#eff2ff",
+              "error-dim": "#9f0519",
+              "primary-dim": "#004e9c"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-background font-body antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="text-2xl font-black text-blue-700 dark:text-blue-400 tracking-tight">Akyldy Kids</span>
+</div>
+<div class="hidden md:flex gap-8 font-plus-jakarta text-sm font-semibold">
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#about">About Us</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#services">Services</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#advantages">Advantages</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#gallery">Gallery</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant text-blue-700 font-semibold hover:bg-blue-50 transition-all active:scale-95">
+<span class="material-symbols-outlined text-sm">call</span>
+                    Call
+                </button>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-bold shadow-lg hover:bg-primary-dim active:scale-95 transition-all">
+                    Enroll Now
+                </button>
+<span class="material-symbols-outlined md:hidden text-on-surface">menu</span>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-surface">
+<div class="absolute inset-0 z-0">
+<div class="absolute top-[-10%] left-[-5%] w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-[-10%] right-[-5%] w-[32rem] h-[32rem] bg-secondary-container/20 rounded-full blur-3xl"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                    Премиальное образование для малышей
+                </div>
+<h1 class="text-6xl md:text-7xl font-extrabold text-primary leading-[1.1] tracking-tight">
+                    Akyldy Kids
+                </h1>
+<p class="text-2xl md:text-3xl text-on-surface-variant font-medium leading-relaxed">
+                    Развиваем умных и счастливых детей через бережный подход и игру.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="bg-primary text-on-primary px-10 py-5 rounded-full text-lg font-bold shadow-xl hover:shadow-primary/30 transition-all active:scale-95">
+                        Записаться на занятие
+                    </button>
+<div class="flex items-center gap-3 px-4">
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full bg-surface-container border-2 border-white overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a smiling young preschool boy with curly hair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLyb43yOb7xTgZSkLt3kEfVpoWRADkrweHlP4Ik_wlmbPvy1jWQLdxQzDaWMz0e3y9hu7LWKfuXKa-DPGJswrUY1FjP82H7zDpgYqISrL3Dxcbf8v9AKIiUmUlt5xRQXCa3zhbju2CKdWfisdpC-lF6Wd3sN_3OWPtr5aikrQjLRkbtDH_-Sg2ffvqD-fAJtxwtkbny7Ehs3MLK44FFOPQQwzQsgv2YYJhSumtUpRB6SnNe6M-DdrLidNBUAzLUPxiquwJTe707Q"/>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container border-2 border-white overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="portrait of a happy young girl laughing during an art class" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn6yBXJEdCuTFlOIP5Q7qmYkUKt4e15VHG1IDCxNmAGk3M69p71CzI8bGMqcHw-i7jcwAWWTLc4Wzk7UFllDk1j2V4NwKcF8gtitj1G50AGDr7TTtYMV9mieahouHJV0LhDvi6tWfjiXXAIltt5XJkkuqNA9AoL6RSuDztwT9Vv8FsX0gHLBnuEhWAS-YiC8IPqPPoQbP8NwvcUXtqnojCP2QH-JUw3vb6xq0RBQFVZAIKO7BjViSj3K_PXG1OHtSNpEmejtOIog"/>
+</div>
+</div>
+<p class="text-sm font-semibold text-on-surface-variant">200+ довольных родителей</p>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-500">
+<img class="w-full aspect-[4/5] object-cover" data-alt="cheerful preschool children sitting on a colorful rug in a bright modern classroom engaging with educational toys" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpaFa-eNt0o-m0uJp8z_vFdMkqqsc9YFOgdUMNydWjjPb5cL9Sx80O78e8pvRGvRq4LrLiCEh8om71z65qcGgXCv4vfhFB-o5nBLV3YhJwRFfgrfweamP2g3qb80Mw08Cay4onxrHQrfcKxEVBAMUYtHJTrHoAIoV_2qOJ36B-xuSQ-DnZxvH8diUu2f91oyIiGCo35IYkvqKnlW4EaTANwbt2N_mDD51Bs0AOYELfcirZiiHRqA9NmshY6N9ojkwLW05ob1E3iQ"/>
+</div>
+<div class="absolute -bottom-6 -left-6 z-20 bg-surface-container-lowest p-6 rounded-2xl shadow-xl flex items-center gap-4 border border-outline-variant/10">
+<div class="w-12 h-12 rounded-full bg-error text-on-error flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">timer</span>
+</div>
+<div>
+<p class="text-xs font-bold text-error uppercase">Осталось мало мест</p>
+<p class="text-on-surface font-bold">Запишитесь сейчас!</p>
+</div>
+</div>
+<!-- Abstract educational shape -->
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-secondary rounded-full opacity-20 blur-xl"></div>
+</div>
+</div>
+</header>
+<!-- About Us Section -->
+<section class="py-24 bg-surface-container-low" id="about">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1 relative">
+<div class="rounded-xl overflow-hidden shadow-lg aspect-square">
+<img class="w-full h-full object-cover" data-alt="professional and friendly female educator smiling in a bright classroom setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7c5eVSM181tB5GxoVGuCkpT_rlIY5OyV6pWs1TkqzB8AQ0jz2NAyjvQlrlcpDUsNdhRuI1MpoIoVftOVvSSlW91z182SQtUnuZtuzXvFOHhmALLXvUklLVfJTkKR9jveZ58-u-R48t3Y9dXq3Z6Ok7llcqCsywbRRpzzFJmUHOutt6VuMMdvJCkWZmG3rIvmgTjtU_VBARrJsTyQIST2Q9xFBGlsftcfDeXrZa_6SVhGCpXdrMx_cyZfkv7jOzlGIMV4Ugmvgsg"/>
+</div>
+<div class="absolute -bottom-10 -right-10 bg-primary p-8 rounded-lg shadow-2xl text-on-primary max-w-xs">
+<p class="text-lg font-bold mb-1">Aina Gul Sautbayeva</p>
+<p class="text-sm opacity-90 leading-relaxed">Основатель и ведущий педагог с 15-летним опытом в развитии детского интеллекта.</p>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-6">
+<h2 class="text-4xl md:text-5xl font-extrabold text-on-surface tracking-tight">Мы помогаем детям раскрыть свой <span class="text-primary italic">потенциал</span></h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                        В центре Akyldy Kids мы верим, что каждый ребенок уникален. Наша миссия — создать среду, где обучение превращается в захватывающее приключение. Мы используем передовые методики развития интеллекта и эмоционального интеллекта.
+                    </p>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                        Наши программы разработаны так, чтобы ребенок не только получал знания, но и учился мыслить критически, общаться и верить в свои силы. Под руководством Айны Гуль Саутбаевой мы создаем будущее для ваших детей уже сегодня.
+                    </p>
+<div class="grid grid-cols-2 gap-6 pt-4">
+<div class="space-y-1">
+<p class="text-3xl font-black text-primary">100%</p>
+<p class="text-sm font-bold text-on-surface-variant uppercase tracking-tighter">Авторские методики</p>
+</div>
+<div class="space-y-1">
+<p class="text-3xl font-black text-secondary-dim">8-10</p>
+<p class="text-sm font-bold text-on-surface-variant uppercase tracking-tighter">Детей в группе</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Grid) -->
+<section class="py-24 bg-surface" id="services">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<h2 class="text-4xl md:text-5xl font-extrabold text-on-surface mb-6 tracking-tight">Наши Направления</h2>
+<p class="text-lg text-on-surface-variant">Комплексный подход к развитию способностей вашего ребенка в уютной и безопасной атмосфере.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 h-auto md:h-[600px]">
+<!-- School Prep -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest rounded-lg p-8 shadow-sm flex flex-col justify-between group hover:shadow-xl transition-all border border-outline-variant/5">
+<div>
+<div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Подготовка к школе</h3>
+<p class="text-on-surface-variant leading-relaxed">Интенсивная программа по чтению, письму и математике. Формируем психологическую готовность к первому классу.</p>
+</div>
+<img class="w-full h-48 object-cover rounded-xl mt-6" data-alt="close-up of a child's hands writing neatly in a notebook with colorful pencils nearby" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3uF8AI23LdIlM_xKAux3gmrxlh5CdnIyw_4sOZwO-6zJRP6eJMLSehlYtV7bfKBTDQU2QqaFBsXHksp4gOK2p1CB4HkkKGR5XpNAhFtyx8ktK0W4TiAgIYWLV64_3dqEiiyTPQ9utrJG8JElPRSfSR131Pl2_gI0Tj8UXgk25vSkDgkjYWtIIGtaYAGTaoh41sRb72zfHflWh9JJafduU3RTDpAYOo1Q8c3v0cXOQLhuEMthRXKkAKtYm5GK_X9VnlnC_elLtgg"/>
+</div>
+<!-- Thinking & Speech -->
+<div class="md:col-span-2 bg-primary text-on-primary rounded-lg p-8 shadow-lg flex items-center gap-8 group">
+<div class="flex-1">
+<h3 class="text-2xl font-bold mb-2">Развитие мышления и речи</h3>
+<p class="opacity-80 text-sm">Логопедические занятия и упражнения на логику через игровые формы.</p>
+</div>
+<div class="w-20 h-20 rounded-full bg-on-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl">psychology</span>
+</div>
+</div>
+<!-- Creative Classes -->
+<div class="md:col-span-1 bg-secondary-container rounded-lg p-6 shadow-sm flex flex-col justify-center items-center text-center group">
+<span class="material-symbols-outlined text-4xl text-on-secondary-container mb-4">palette</span>
+<h3 class="text-lg font-bold text-on-secondary-container">Творческие занятия</h3>
+</div>
+<!-- Individual Lessons -->
+<div class="md:col-span-1 bg-surface-container-high rounded-lg p-6 shadow-sm flex flex-col justify-center items-center text-center group">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">person</span>
+<h3 class="text-lg font-bold">Индивидуальные уроки</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Advantages Section -->
+<section class="py-24 bg-surface-container-low" id="advantages">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-xl">
+<h2 class="text-4xl font-extrabold text-on-surface mb-4">Почему выбирают нас</h2>
+<p class="text-on-surface-variant text-lg">Мы создали идеальные условия для роста и развития вашего ребенка.</p>
+</div>
+<button class="bg-surface-container-lowest text-primary px-8 py-3 rounded-full font-bold shadow-sm hover:shadow-md transition-all">
+                    Посмотреть все преимущества
+                </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Adv 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-lg shadow-sm border border-outline-variant/5">
+<div class="text-secondary-dim mb-6">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Опытный педагог</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Наши специалисты имеют высшее педагогическое образование и любят свое дело.</p>
+</div>
+<!-- Adv 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-lg shadow-sm border border-outline-variant/5">
+<div class="text-primary mb-6">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">center_focus_strong</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Индивидуальный подход</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Адаптируем программу под темп и особенности каждого маленького ученика.</p>
+</div>
+<!-- Adv 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-lg shadow-sm border border-outline-variant/5">
+<div class="text-tertiary mb-6">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Уютная атмосфера</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Безопасное пространство, где ребенку комфортно как дома.</p>
+</div>
+<!-- Adv 4 -->
+<div class="bg-surface-container-lowest p-8 rounded-lg shadow-sm border border-outline-variant/5">
+<div class="text-error mb-6">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Малые группы</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">До 10 детей в группе, что гарантирует внимание каждому ребенку.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-24 bg-surface overflow-hidden" id="gallery">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-extrabold text-on-surface mb-4 tracking-tight">Жизнь в нашем центре</h2>
+<div class="h-1.5 w-24 bg-secondary-container mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
+<div class="aspect-square rounded-xl overflow-hidden shadow-md transform hover:scale-[1.02] transition-transform duration-500">
+<img class="w-full h-full object-cover" data-alt="group of children excitedly doing a hands-on science experiment in a bright classroom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH6ALfaq9WYRwvbkIz7e3dR4pbwIEpII29CvJWjoR4Sq41YHwFYu-5XDMcODm12yZXQiKualPZQpfk4gVvUeb01wv5usbjzwds80AtLgkp3ukZRQEboqLngtSCOS7-e_325FXtFu2J1dlbMXHpwQqWJXbBnUIKWDe06ouqLzypJCcKcbs2IFtfniVKfjfzjzaKUt9SIvyklRzEm4RKUINHbJgpCNPt3NceDPBMm60SFUaNlgsY0LEW-sSgII-nuQNBJIOj1nA3Ug"/>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden shadow-md transform translate-y-8 hover:scale-[1.02] transition-transform duration-500">
+<img class="w-full h-full object-cover" data-alt="little girl focused on painting a colorful sun on a canvas in a bright art studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApln6UtjuBCZDCeHyaXwS7KZu2gbCWZepnw6Rjw2IMHN-zWdqkU_7q3vs6OhFbMiVbIx7asaFhZgQD7NcnzsCe5zzpGxPAzf9XsBdmyGmIT4ohYTkr2k-tppOjuyGFTy6qqK6hapu2hSyl5_UkzOUbQpCTx1pcQbKF6nE_ECLNnz0ijUOp3NDxVr8vQUD1WTHqf5-DlXlFMm75iPlD4zD8vQu0ZOBGrV4tSY7TkV1vK_Y48cESJFvLCizLNMUweRsMULCSQDA95w"/>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden shadow-md transform hover:scale-[1.02] transition-transform duration-500">
+<img class="w-full h-full object-cover" data-alt="young child building a complex structure with colorful wooden blocks on a clean classroom floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApX9UVTWG9EpdFuKDvQ7i8Etz1IwwB8XBUzmtlmjp8Vahud1JQQG22KZKbJQb0Z2-ooaQGLkWry4ALbP1OzeRpH9A039q0kN6qosYJLVWKKfEpyuPbMHKyey1ausGKzTTD0s2gaW9mjl3UfB17U3Ok4RyWPi6KJ7-EltQunA0_6bvmYREnTbKh8I27Eh_iXiVejwbCp_ZiN7JLYDzMSSDMGtf8F7pKY__sp4iGbDfqr9vhG6V3p_0msNf2ezEYokGrwtkPeAspOQ"/>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden shadow-md transform -translate-y-8 hover:scale-[1.02] transition-transform duration-500">
+<img class="w-full h-full object-cover" data-alt="teacher reading a picture book to a group of captivated preschool children sitting in a circle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCljVNqMVN1n4aUrvqaAu1XZVOOCSl1hQYP65M3PN5tZOYRwG95_DRwIbzGcutPYRFUpBtw13GuA6SZGu7ZhZfF68S6PmXDKfGsT0d__7ULwJ_i7c-YSSOKAJvy6M-wG4lxR_xsl11uLZT9UvG_GLUEaqx-TimBJYPJ7yrCvhDJm3PY3Wu7KZalSx6hY9F3JK4Ik6g4Minp7bZSlXtpdlhackL6mI6jUbkGSBnY5D4-Z-CO-RK4X6omz_gnNqn7iyxBq1jJV5sX7A"/>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden shadow-md transform hover:scale-[1.02] transition-transform duration-500">
+<img class="w-full h-full object-cover" data-alt="preschool children holding hands and playing a circle game outdoors in a sunny park" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJg0558rlosf1nfwg3WYpgYXVBC0Sv_Ry8fWVNfqXld2DCEFxsjQSPJyonTPaPucSLdjZQ1BJjSAtbY3bOoXhze4nR4kkB1JkDGL4qS4A2Ng3BWuCjm59hovuehTCdA4ha9fs32Hbqme6opbAXO9oIP5pnL3LNA9zG_m3wwq_w72RKB2IVgmyT7ChwvxpwCZdD15Xvi0RaxmUUYVCCQg4L8o6rU-z9J8_mJ0R0vy5frxNwiljYahTEKLGEkwmTEhtdCcTcrLrmZQ"/>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden shadow-md transform translate-y-8 hover:scale-[1.02] transition-transform duration-500">
+<img class="w-full h-full object-cover" data-alt="two young children smiling and sharing educational toys in a friendly classroom setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6FS3p_X4BmWE_2zPnVkf5dFPTzJsaHKz7KKgCqDpovfbKh28S161VfQN5D44DmjCCW4jV_Hp0GfI_1NA9z2AuLc4dCh2kuic7nGlOtBQHm_uf_tnakbDGi1QR-I4eafaKBez1HeIqxooOhVfHYe3v8jWG7_53aTxM9ziLfAxm2bF1AhY_29M0qS2paCKCdsz5RzjxVEW7PCtqyB8dQ_SvL50_Yt9gpKjG0kenPoUi7F0DMKSLxJLaKZOriWj9MRTrpB_uwLqGxA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Info & CTA Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6">
+<div class="bg-primary-container rounded-3xl p-8 md:p-16 relative overflow-hidden flex flex-col lg:flex-row gap-12 items-center">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+<div class="flex-1 space-y-8 z-10">
+<h2 class="text-4xl md:text-5xl font-extrabold text-on-primary-container tracking-tight">Готовы подарить ребенку лучшее будущее?</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<div>
+<p class="font-bold text-on-primary-container">Наш адрес</p>
+<p class="text-on-primary-container/80">Казахстан, г. Актау, 12 мкр, 42 дом</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">phone</span>
+</div>
+<div>
+<p class="font-bold text-on-primary-container">Телефон</p>
+<p class="text-on-primary-container/80">8 700 615 0020</p>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-primary/40 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                            Написать в WhatsApp
+                        </button>
+<button class="bg-white text-primary px-8 py-4 rounded-full font-bold shadow-sm hover:bg-surface transition-all flex items-center gap-2 border border-primary/10">
+                            Позвонить сейчас
+                        </button>
+</div>
+<p class="text-sm font-bold text-error uppercase animate-pulse">Успейте записаться — осталось всего 3 места в утреннюю группу!</p>
+</div>
+<div class="w-full lg:w-1/3 z-10">
+<div class="bg-white rounded-2xl p-6 shadow-xl space-y-4">
+<p class="text-xl font-bold text-center mb-4">Быстрая запись</p>
+<input class="w-full px-4 py-3 bg-surface rounded-lg border-none focus:ring-2 focus:ring-primary/40 transition-all text-on-surface" placeholder="Имя ребенка" type="text"/>
+<input class="w-full px-4 py-3 bg-surface rounded-lg border-none focus:ring-2 focus:ring-primary/40 transition-all text-on-surface" placeholder="Ваш телефон" type="tel"/>
+<button class="w-full bg-secondary-container text-on-secondary-container py-4 rounded-lg font-bold hover:bg-secondary-fixed transition-all active:scale-[0.98]">
+                            Отправить заявку
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 gap-6 max-w-7xl mx-auto">
+<div class="space-y-2">
+<span class="text-xl font-bold text-blue-700">Akyldy Kids</span>
+<p class="text-slate-500 text-sm">Центр интеллектуального развития</p>
+</div>
+<div class="flex gap-8 font-plus-jakarta text-sm text-slate-500">
+<a class="hover:text-blue-600 hover:underline transition-all" href="#">Privacy Policy</a>
+<a class="hover:text-blue-600 hover:underline transition-all" href="#">Terms of Service</a>
+<a class="hover:text-blue-600 hover:underline transition-all" href="#">Contact Us</a>
+<a class="hover:text-blue-600 hover:underline transition-all" href="#">Careers</a>
+</div>
+<p class="font-plus-jakarta text-sm text-slate-500">© 2024 Akyldy Kids Educational Center. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
